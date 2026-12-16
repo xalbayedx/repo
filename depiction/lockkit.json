@@ -37,6 +37,15 @@
    "views": [
     {
      "class": "DepictionSubheaderView",
+     "title": "1.3.4",
+     "useBoldText": true
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "Padlock fixes for Beside Clock and With Panel. New Lock Icon options: Position, Match Clock Size, Gap From Clock, Reset. The preview shows the padlock. Tap to Open (with a switch). Countdowns in your iPhone's language."
+    },
+    {
+     "class": "DepictionSubheaderView",
      "title": "1.3.3",
      "useBoldText": true
     },
