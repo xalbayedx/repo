@@ -37,6 +37,15 @@
    "views": [
     {
      "class": "DepictionSubheaderView",
+     "title": "1.3.3",
+     "useBoldText": true
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "Mini live preview at the top of every LockKit settings page. Tap it to see it full screen."
+    },
+    {
+     "class": "DepictionSubheaderView",
      "title": "1.3.2",
      "useBoldText": true
     },
