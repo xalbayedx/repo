@@ -1,0 +1,77 @@
+{
+ "minVersion": "0.1",
+ "class": "DepictionTabView",
+ "headerImage": "https://xalbayedx.github.io/repo/logo.png",
+ "tintColor": "#8C6BFF",
+ "tabs": [
+  {
+   "tabname": "Details",
+   "class": "DepictionStackView",
+   "views": [
+    {
+     "class": "DepictionHeaderView",
+     "title": "LockKit"
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "A calm, modern lock screen for iOS 15 (rootless).\n\n- **5 layouts:** Modern, Classic, Compact, List and Stacked\n- **Weather** above or beside the clock, or as a card\n- **Up Next:** your next event, reminder or alarm, with a countdown\n- **Colors** from your wallpaper, fonts, spacing and lock icon controls\n- **Quick styles:** Modern, Classic, Minimal and Bold\n\nSettings: Settings > LockKit."
+    },
+    {
+     "class": "DepictionSeparatorView"
+    },
+    {
+     "class": "DepictionTableTextView",
+     "title": "Developer",
+     "text": "xalbayedx"
+    },
+    {
+     "class": "DepictionTableTextView",
+     "title": "Compatibility",
+     "text": "iOS 15, rootless (Dopamine)"
+    }
+   ]
+  },
+  {
+   "tabname": "Changelog",
+   "class": "DepictionStackView",
+   "views": [
+    {
+     "class": "DepictionSubheaderView",
+     "title": "1.2.9",
+     "useBoldText": true
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "Up Next looks work in every layout. Alarms show again. Alignment matches each layout. Hide switches undo right away."
+    },
+    {
+     "class": "DepictionSubheaderView",
+     "title": "1.2.8",
+     "useBoldText": true
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "Card Background for Simple Up Next. Lock icon alignment fixes."
+    },
+    {
+     "class": "DepictionSubheaderView",
+     "title": "1.2.7",
+     "useBoldText": true
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "Every weather setting works in every position. Up Next left, weather right in Modern."
+    },
+    {
+     "class": "DepictionSubheaderView",
+     "title": "1.2.6",
+     "useBoldText": true
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "Weather above the clock, Simple Up Next, padlock sliders, new Stacked, Classic and Bold styles."
+    }
+   ]
+  }
+ ]
+}
