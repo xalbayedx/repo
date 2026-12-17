@@ -37,6 +37,15 @@
    "views": [
     {
      "class": "DepictionSubheaderView",
+     "title": "1.5.5",
+     "useBoldText": true
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "Show Battery Percentage: in apps the signal and Wi-Fi icons no longer disappear while charging, and the battery keeps its normal size. Turning it off brings back iOS's own battery exactly as it was."
+    },
+    {
+     "class": "DepictionSubheaderView",
      "title": "1.5.4",
      "useBoldText": true
     },
