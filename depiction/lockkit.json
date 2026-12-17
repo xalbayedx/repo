@@ -37,6 +37,15 @@
    "views": [
     {
      "class": "DepictionSubheaderView",
+     "title": "1.4.5",
+     "useBoldText": true
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "Hold to Open fixed: press and hold an event, reminder, alarm or the weather to open its app. Hide options now also work in Notification Center (swiped down on the Home Screen or in an app); the Home Screen and apps stay as they are."
+    },
+    {
+     "class": "DepictionSubheaderView",
      "title": "1.4.4",
      "useBoldText": true
     },
