@@ -37,6 +37,15 @@
    "views": [
     {
      "class": "DepictionSubheaderView",
+     "title": "1.4.7",
+     "useBoldText": true
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "Fixed a crash when swiping left to the camera with Hide Home Bar on (the home bar is now faded out instead of hidden). Fixed Hold to Open freezing the phone for about 10 seconds: apps now open right away. The clock handles time changes more safely."
+    },
+    {
+     "class": "DepictionSubheaderView",
      "title": "1.4.6",
      "useBoldText": true
     },
