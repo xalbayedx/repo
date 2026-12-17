@@ -37,6 +37,15 @@
    "views": [
     {
      "class": "DepictionSubheaderView",
+     "title": "1.6.0",
+     "useBoldText": true
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "Show Battery Percentage, closer to iOS 16: white number and bolt on the green (charging) and red (20% or less) battery, and one bolt only when you plug in, inside the battery next to the number. Turn it off to get iOS 15's own battery back."
+    },
+    {
+     "class": "DepictionSubheaderView",
      "title": "1.5.9",
      "useBoldText": true
     },
