@@ -37,6 +37,15 @@
    "views": [
     {
      "class": "DepictionSubheaderView",
+     "title": "1.4.3",
+     "useBoldText": true
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "Tap to Open is now Hold to Open: press and hold an event, reminder, alarm or the weather to open its app, with a small vibration. A quick tap does nothing."
+    },
+    {
+     "class": "DepictionSubheaderView",
      "title": "1.4.2",
      "useBoldText": true
     },
