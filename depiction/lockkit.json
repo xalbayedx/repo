@@ -37,6 +37,15 @@
    "views": [
     {
      "class": "DepictionSubheaderView",
+     "title": "1.4.1",
+     "useBoldText": true
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "Colors: one Use Colors switch, one-tap text and accent colors (Wallpaper matches your wallpaper automatically), Aa samples. Hide Elements: Control Center bar, status bar, status icons; Hide Carrier Name fixed."
+    },
+    {
+     "class": "DepictionSubheaderView",
      "title": "1.4.0",
      "useBoldText": true
     },
