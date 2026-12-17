@@ -37,6 +37,15 @@
    "views": [
     {
      "class": "DepictionSubheaderView",
+     "title": "1.5.1",
+     "useBoldText": true
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "Show Battery Percentage: added diagnostics to LockKit.log to find why the number does not show."
+    },
+    {
+     "class": "DepictionSubheaderView",
      "title": "1.5.0",
      "useBoldText": true
     },
