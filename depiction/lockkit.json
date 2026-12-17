@@ -37,6 +37,15 @@
    "views": [
     {
      "class": "DepictionSubheaderView",
+     "title": "1.4.4",
+     "useBoldText": true
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "Hide options stay on until you have finished swiping up, so hidden items no longer show again when you start to unlock. Carrier name, status bar, status icons, clock, date and lock icon can no longer be shown again by iOS while the lock screen is up."
+    },
+    {
+     "class": "DepictionSubheaderView",
      "title": "1.4.3",
      "useBoldText": true
     },
