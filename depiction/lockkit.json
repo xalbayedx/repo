@@ -37,6 +37,15 @@
    "views": [
     {
      "class": "DepictionSubheaderView",
+     "title": "1.4.9",
+     "useBoldText": true
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "Hide Airplane Mode fixed: LockKit now finds the airplane icon on your iOS by itself, and Hide Other Icons no longer hides it. The log lists every status bar icon kind on your phone."
+    },
+    {
+     "class": "DepictionSubheaderView",
      "title": "1.4.8",
      "useBoldText": true
     },
