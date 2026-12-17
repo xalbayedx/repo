@@ -37,6 +37,15 @@
    "views": [
     {
      "class": "DepictionSubheaderView",
+     "title": "1.5.9",
+     "useBoldText": true
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "Show Battery Percentage: while charging, the bolt now sits inside the battery next to the number, like iOS 16. Nothing is drawn beside the battery any more."
+    },
+    {
+     "class": "DepictionSubheaderView",
      "title": "1.5.8",
      "useBoldText": true
     },
