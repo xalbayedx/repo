@@ -37,6 +37,15 @@
    "views": [
     {
      "class": "DepictionSubheaderView",
+     "title": "1.5.3",
+     "useBoldText": true
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "Show Battery Percentage: the number is centered inside the battery, bigger and bolder like iOS 16, without the charging bolt showing through; it matches the number iOS shows and updates as soon as the level changes. New: Hide Percentage in Control Center. Back Up and Restore Settings moved to the Debug page."
+    },
+    {
+     "class": "DepictionSubheaderView",
      "title": "1.5.2",
      "useBoldText": true
     },
