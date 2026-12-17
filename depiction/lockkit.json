@@ -37,6 +37,15 @@
    "views": [
     {
      "class": "DepictionSubheaderView",
+     "title": "1.4.2",
+     "useBoldText": true
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "Hide Clock and Hide Date are separate and work with the info panel. Hide \"Swipe up to open\" fixed. New Hide Home Bar and Hide \"No Older Notifications\" (lock screen and Notification Center). Other hide options apply only on the lock screen. Tap to Open: events, reminders, alarms (Alarm tab) and weather, with a small vibration."
+    },
+    {
+     "class": "DepictionSubheaderView",
      "title": "1.4.1",
      "useBoldText": true
     },
