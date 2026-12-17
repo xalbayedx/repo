@@ -37,6 +37,15 @@
    "views": [
     {
      "class": "DepictionSubheaderView",
+     "title": "1.5.2",
+     "useBoldText": true
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "Show Battery Percentage fixed for iOS 15.1.1: LockKit now finds the battery icon your iOS uses, so the number can show inside it."
+    },
+    {
+     "class": "DepictionSubheaderView",
      "title": "1.5.1",
      "useBoldText": true
     },
