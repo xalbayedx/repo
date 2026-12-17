@@ -37,6 +37,15 @@
    "views": [
     {
      "class": "DepictionSubheaderView",
+     "title": "1.3.8",
+     "useBoldText": true
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "Weather: clearer Status, Refresh Now, °C/°F, Location Name and Feels Like; Position works in every layout. Alignment stays when you switch layouts. Accent colors match what you pick. Lock Screen: hide options apply right away; Hide Flashlight, Hide Camera, Hide Carrier Name."
+    },
+    {
+     "class": "DepictionSubheaderView",
      "title": "1.3.7",
      "useBoldText": true
     },
