@@ -37,6 +37,15 @@
    "views": [
     {
      "class": "DepictionSubheaderView",
+     "title": "1.5.8",
+     "useBoldText": true
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "Show Battery Percentage: during iOS's plug-in animation, all of iOS's bolt layers LockKit knows are hidden, so the faint second bolt should be gone. LockKit.log lists the battery's layers once while charging."
+    },
+    {
+     "class": "DepictionSubheaderView",
      "title": "1.5.7",
      "useBoldText": true
     },
