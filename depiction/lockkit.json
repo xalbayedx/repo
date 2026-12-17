@@ -37,6 +37,15 @@
    "views": [
     {
      "class": "DepictionSubheaderView",
+     "title": "1.4.8",
+     "useBoldText": true
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "New Status Bar group in Hide Elements: Hide Status Bar, Hide Carrier Name, Hide Signal (with LTE / 5G), Hide Wi-Fi, Hide Battery, Hide Airplane Mode and Hide Other Icons, each on its own switch. Hide Status Icons is replaced: if it was on, Hide Signal, Hide Wi-Fi and Hide Battery start on."
+    },
+    {
+     "class": "DepictionSubheaderView",
      "title": "1.4.7",
      "useBoldText": true
     },
