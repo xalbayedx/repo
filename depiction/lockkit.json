@@ -37,6 +37,15 @@
    "views": [
     {
      "class": "DepictionSubheaderView",
+     "title": "1.4.6",
+     "useBoldText": true
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "The lock screen clock and date always match your phone's time: updated when the screen turns on, every minute from the real time, and right away after a time zone, time or 12/24-hour change. Up Next: \"Today\" and \"Tomorrow\" switch at midnight; event times, countdowns and the schedule follow the current time zone."
+    },
+    {
+     "class": "DepictionSubheaderView",
      "title": "1.4.5",
      "useBoldText": true
     },
