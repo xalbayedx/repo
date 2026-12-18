@@ -37,6 +37,15 @@
    "views": [
     {
      "class": "DepictionSubheaderView",
+     "title": "1.8.0",
+     "useBoldText": true
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "Fixed: the padlock still showed when you opened Notification Center right after unlocking. It now stays hidden there while your iPhone is unlocked, with any Auto-Hide setting, Off included."
+    },
+    {
+     "class": "DepictionSubheaderView",
      "title": "1.7.9",
      "useBoldText": true
     },
