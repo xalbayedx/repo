@@ -37,6 +37,15 @@
    "views": [
     {
      "class": "DepictionSubheaderView",
+     "title": "1.7.0",
+     "useBoldText": true
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "Stacked layout: with Weather Position set to Below, the weather now sits right above the big clock and lines up with it."
+    },
+    {
+     "class": "DepictionSubheaderView",
      "title": "1.6.9",
      "useBoldText": true
     },
