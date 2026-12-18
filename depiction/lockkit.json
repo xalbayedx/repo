@@ -37,6 +37,15 @@
    "views": [
     {
      "class": "DepictionSubheaderView",
+     "title": "1.6.5",
+     "useBoldText": true
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "Show Battery Percentage: the plug-in animation is back on the lock screen, Home Screen and in apps. It still never plays in Control Center."
+    },
+    {
+     "class": "DepictionSubheaderView",
      "title": "1.6.4",
      "useBoldText": true
     },
