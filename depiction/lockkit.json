@@ -37,6 +37,15 @@
    "views": [
     {
      "class": "DepictionSubheaderView",
+     "title": "1.8.8",
+     "useBoldText": true
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "Fixed: Custom Carrier Name (renamed from Carrier Name) now stays when iOS refreshes the status bar. Its hint shows your real carrier name."
+    },
+    {
+     "class": "DepictionSubheaderView",
      "title": "1.8.7",
      "useBoldText": true
     },
