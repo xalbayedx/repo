@@ -37,6 +37,15 @@
    "views": [
     {
      "class": "DepictionSubheaderView",
+     "title": "1.7.1",
+     "useBoldText": true
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "Stacked layout: with Weather Position set to Beside, the weather on the date's line now shows every detail: icon, temperature and feels-like, with the condition and place under it."
+    },
+    {
+     "class": "DepictionSubheaderView",
      "title": "1.7.0",
      "useBoldText": true
     },
