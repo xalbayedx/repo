@@ -37,6 +37,15 @@
    "views": [
     {
      "class": "DepictionSubheaderView",
+     "title": "1.7.7",
+     "useBoldText": true
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "Auto-Hide Lock Icon alone decides the padlock: the Hide While Unlocked switch is gone. With 3, 5 or 10 s, the padlock fades on the lock screen and stays hidden while your iPhone is unlocked (Home Screen, apps, Notification Center). With Off it's never hidden."
+    },
+    {
+     "class": "DepictionSubheaderView",
      "title": "1.7.6",
      "useBoldText": true
     },
