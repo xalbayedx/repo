@@ -37,6 +37,15 @@
    "views": [
     {
      "class": "DepictionSubheaderView",
+     "title": "1.9.1",
+     "useBoldText": true
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "New: icons in Carrier Name. Put an SF Symbol name in brackets, like [heart.fill] or Talia [heart.fill]."
+    },
+    {
+     "class": "DepictionSubheaderView",
      "title": "1.9.0",
      "useBoldText": true
     },
