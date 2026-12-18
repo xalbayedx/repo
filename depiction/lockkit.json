@@ -37,6 +37,15 @@
    "views": [
     {
      "class": "DepictionSubheaderView",
+     "title": "1.8.5",
+     "useBoldText": true
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "The custom message now always sits at the bottom of the lock screen, between the flashlight and camera. Pick its icon from a grid of 23 icons (or None), or type any SF Symbol name in Custom."
+    },
+    {
+     "class": "DepictionSubheaderView",
      "title": "1.8.4",
      "useBoldText": true
     },
