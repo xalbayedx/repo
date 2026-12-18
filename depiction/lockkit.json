@@ -37,6 +37,15 @@
    "views": [
     {
      "class": "DepictionSubheaderView",
+     "title": "1.7.8",
+     "useBoldText": true
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "Auto-Hide Lock Icon follows its timer on the lock screen, even after Face ID unlocks. Once you swipe up and leave the lock screen, the padlock stays hidden until you lock your iPhone again."
+    },
+    {
+     "class": "DepictionSubheaderView",
      "title": "1.7.7",
      "useBoldText": true
     },
