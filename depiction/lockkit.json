@@ -37,6 +37,15 @@
    "views": [
     {
      "class": "DepictionSubheaderView",
+     "title": "2.0.0",
+     "useBoldText": true
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "New: after a respring, your last weather and today's Up Next show right away, while the fresh ones load a few seconds later. Saved weather is used if under 3 hours old; saved Up Next if from today and under 6 hours old."
+    },
+    {
+     "class": "DepictionSubheaderView",
      "title": "1.9.9",
      "useBoldText": true
     },
