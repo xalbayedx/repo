@@ -37,6 +37,15 @@
    "views": [
     {
      "class": "DepictionSubheaderView",
+     "title": "1.7.4",
+     "useBoldText": true
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "Auto-Hide Lock Icon stays hidden in Notification Center: once the padlock fades, pulling down Notification Center keeps it hidden, and if anything shows it again it fades when your time is up."
+    },
+    {
+     "class": "DepictionSubheaderView",
      "title": "1.7.3",
      "useBoldText": true
     },
