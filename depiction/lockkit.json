@@ -37,6 +37,15 @@
    "views": [
     {
      "class": "DepictionSubheaderView",
+     "title": "1.7.2",
+     "useBoldText": true
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "Up Next Background now works in every layout: Classic and Stacked can put Up Next in a Glass or Tinted Glass box (default None). Simple Up Next matches its picture in Settings: \"Up Next\", the title, then when in the accent color, always on the left."
+    },
+    {
+     "class": "DepictionSubheaderView",
      "title": "1.7.1",
      "useBoldText": true
     },
