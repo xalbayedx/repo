@@ -37,6 +37,15 @@
    "views": [
     {
      "class": "DepictionSubheaderView",
+     "title": "1.9.7",
+     "useBoldText": true
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "Fixed: LTE / 5G takes your color wherever iOS shows it as text, the Home Screen included. Changed: the safety guard counts a respring as OK after 15 seconds instead of 60, so a few quick resprings while testing no longer turn LockKit off."
+    },
+    {
+     "class": "DepictionSubheaderView",
      "title": "1.9.6",
      "useBoldText": true
     },
