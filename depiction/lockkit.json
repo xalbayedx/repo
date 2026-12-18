@@ -37,6 +37,15 @@
    "views": [
     {
      "class": "DepictionSubheaderView",
+     "title": "1.9.2",
+     "useBoldText": true
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "New: Status Bar colors (Settings > Colors > Status Bar). Signal (with LTE / 5G), Wi-Fi, Carrier Name, Battery and Time, each its own color, everywhere: lock screen, Home Screen, Control Center and inside apps. Default keeps iOS's own colors."
+    },
+    {
+     "class": "DepictionSubheaderView",
      "title": "1.9.1",
      "useBoldText": true
     },
