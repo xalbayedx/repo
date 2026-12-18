@@ -37,6 +37,15 @@
    "views": [
     {
      "class": "DepictionSubheaderView",
+     "title": "1.7.6",
+     "useBoldText": true
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "Fixed: the padlock came back when you pulled down Notification Center over the Home Screen (iOS reports \"locked\" there). Hide While Unlocked and Auto-Hide now check whether your iPhone is really locked with its passcode."
+    },
+    {
+     "class": "DepictionSubheaderView",
      "title": "1.7.5",
      "useBoldText": true
     },
