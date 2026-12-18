@@ -37,6 +37,15 @@
    "views": [
     {
      "class": "DepictionSubheaderView",
+     "title": "1.8.9",
+     "useBoldText": true
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "Fixed: Carrier Name did nothing because LockKit couldn't find the carrier label on your lock screen. Its hint now shows your real carrier name. The setting is called Carrier Name again."
+    },
+    {
+     "class": "DepictionSubheaderView",
      "title": "1.8.8",
      "useBoldText": true
     },

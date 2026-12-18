@@ -1257,3 +1257,24 @@ Size: 214876
 MD5sum: b686c5785de49122fd2e611e49282c2e
 SHA1: 92a630d724e95e8d0bf3e2bfb36cec4a615b129e
 SHA256: 92ce9728c83e608ef1fc1db84aa6578768c4058f209b1f35bfb94e321c28f7c4
+
+Package: com.xalbayedx.lockkit
+Name: LockKit
+Description: Customize your lock screen.
+Maintainer: xalbayedx
+Author: xalbayedx
+Section: Tweaks
+Icon: https://xalbayedx.github.io/repo/CydiaIcon.png
+Conflicts: com.yourname.lockkit
+Replaces: com.yourname.lockkit
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader, firmware (>= 15.0)
+Architecture: iphoneos-arm64
+Version: 1.8.9
+Installed-Size: 1356
+Depiction: https://xalbayedx.github.io/repo/depiction/
+SileoDepiction: https://xalbayedx.github.io/repo/depiction/lockkit.json
+Filename: debs/com.xalbayedx.lockkit_1.8.9_iphoneos-arm64.deb
+Size: 217190
+MD5sum: 7dd07a432c15bc6cd8e8a019e745e7bf
+SHA1: c2121d918c90676430f8c0faa3a62615099b2806
+SHA256: 526985edb962e03446394e5bdce91a4b4ce1b0bc7834e7dfdda23986fb506869
