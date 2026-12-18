@@ -37,6 +37,15 @@
    "views": [
     {
      "class": "DepictionSubheaderView",
+     "title": "1.6.9",
+     "useBoldText": true
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "Weather: the Card position is gone (Above, Beside or Below in every layout; a saved Card becomes Below). Up Next Settings: new Background choice for the Up Next box: Glass, Tinted Glass or None."
+    },
+    {
+     "class": "DepictionSubheaderView",
      "title": "1.6.8",
      "useBoldText": true
     },
