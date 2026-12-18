@@ -37,6 +37,15 @@
    "views": [
     {
      "class": "DepictionSubheaderView",
+     "title": "1.9.6",
+     "useBoldText": true
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "Changed: the LTE / 5G color starts on Default (iOS's own color) instead of following Signal. Fixed: LTE / 5G takes your color on the Home Screen. Fixed: Carrier Name icons (like [heart.fill]) and the Carrier Name color show in Control Center."
+    },
+    {
+     "class": "DepictionSubheaderView",
      "title": "1.9.5",
      "useBoldText": true
     },
