@@ -37,6 +37,15 @@
    "views": [
     {
      "class": "DepictionSubheaderView",
+     "title": "2.0.2",
+     "useBoldText": true
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "Changed: weather comes only from the Weather app on your iPhone, so it always matches it. Open-Meteo is removed. New: if the Weather app has no weather, the lock screen shows ?° and Weather settings > Status says what to do."
+    },
+    {
+     "class": "DepictionSubheaderView",
      "title": "2.0.1",
      "useBoldText": true
     },
