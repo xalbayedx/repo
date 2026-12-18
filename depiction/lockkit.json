@@ -37,6 +37,15 @@
    "views": [
     {
      "class": "DepictionSubheaderView",
+     "title": "1.7.9",
+     "useBoldText": true
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "The padlock stays hidden while your iPhone is unlocked (Home Screen, apps, Notification Center) with any Auto-Hide setting, Off included. On the lock screen Auto-Hide still decides."
+    },
+    {
+     "class": "DepictionSubheaderView",
      "title": "1.7.8",
      "useBoldText": true
     },
