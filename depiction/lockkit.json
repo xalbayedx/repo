@@ -37,6 +37,15 @@
    "views": [
     {
      "class": "DepictionSubheaderView",
+     "title": "2.0.1",
+     "useBoldText": true
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "New: Match Weather App (Weather settings > Source, on by default). LockKit shows the same weather as the Weather app, read from iOS with no extra downloads. If that weather is missing or over 2 hours old, Open-Meteo is used as before."
+    },
+    {
+     "class": "DepictionSubheaderView",
      "title": "2.0.0",
      "useBoldText": true
     },
