@@ -37,6 +37,15 @@
    "views": [
     {
      "class": "DepictionSubheaderView",
+     "title": "1.8.2",
+     "useBoldText": true
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "Fixed: the padlock still showed when you pulled down Notification Center right after unlocking. It now stays hidden there once you've swiped the lock screen away."
+    },
+    {
+     "class": "DepictionSubheaderView",
      "title": "1.8.1",
      "useBoldText": true
     },
