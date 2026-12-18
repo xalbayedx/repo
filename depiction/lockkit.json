@@ -37,6 +37,15 @@
    "views": [
     {
      "class": "DepictionSubheaderView",
+     "title": "1.8.3",
+     "useBoldText": true
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "Fixed: Up Next showed in Notification Center when music started on the Home Screen or in an app. Hide While Music Plays now follows music wherever it starts or stops."
+    },
+    {
+     "class": "DepictionSubheaderView",
      "title": "1.8.2",
      "useBoldText": true
     },
