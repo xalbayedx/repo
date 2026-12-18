@@ -37,6 +37,15 @@
    "views": [
     {
      "class": "DepictionSubheaderView",
+     "title": "2.0.3",
+     "useBoldText": true
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "Changed: when the Weather app has no weather, the lock screen shows -° instead of ?°. Weather settings > Status still says what to do."
+    },
+    {
+     "class": "DepictionSubheaderView",
      "title": "2.0.2",
      "useBoldText": true
     },
