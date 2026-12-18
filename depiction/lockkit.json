@@ -37,6 +37,15 @@
    "views": [
     {
      "class": "DepictionSubheaderView",
+     "title": "1.8.1",
+     "useBoldText": true
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "The padlock only hides once your iPhone is fully unlocked and you're on the Home Screen (or in an app). On the lock screen it stays, even after Face ID unlocks (with Auto-Hide set to Off)."
+    },
+    {
+     "class": "DepictionSubheaderView",
      "title": "1.8.0",
      "useBoldText": true
     },
