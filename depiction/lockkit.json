@@ -37,6 +37,15 @@
    "views": [
     {
      "class": "DepictionSubheaderView",
+     "title": "2.1.1",
+     "useBoldText": true
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "Fixed: the Home Bar and Control Center Bar colors now show. Changed: the home bar stays Apple's everywhere (lock screen and inside apps), following its animations and hiding, with only its color changed; the Control Center Bar color follows its animations."
+    },
+    {
+     "class": "DepictionSubheaderView",
      "title": "2.1.0",
      "useBoldText": true
     },
