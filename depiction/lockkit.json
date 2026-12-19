@@ -37,6 +37,15 @@
    "views": [
     {
      "class": "DepictionSubheaderView",
+     "title": "2.2.0",
+     "useBoldText": true
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "Fixed: the page going up for a few seconds (also after a respring); the lock screen Home Bar being white for a few seconds after a respring. Changed: Swipe Up Text color shows the text plainly in the chosen color. Improved: fewer weather requests."
+    },
+    {
+     "class": "DepictionSubheaderView",
      "title": "2.1.9",
      "useBoldText": true
     },
