@@ -37,6 +37,15 @@
    "views": [
     {
      "class": "DepictionSubheaderView",
+     "title": "2.2.3",
+     "useBoldText": true
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "Added: Home Bar in Apps follows Apple's light and dark (your color over dark apps, a darker shade over light apps)."
+    },
+    {
+     "class": "DepictionSubheaderView",
      "title": "2.2.2",
      "useBoldText": true
     },
