@@ -37,6 +37,15 @@
    "views": [
     {
      "class": "DepictionSubheaderView",
+     "title": "2.1.4",
+     "useBoldText": true
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "Fixed: the lock screen moving down after unlocking and coming back; weather showing -° after a respring; Swipe Up Text color. Added: a log line for the lock screen home bar."
+    },
+    {
+     "class": "DepictionSubheaderView",
      "title": "2.1.3",
      "useBoldText": true
     },
