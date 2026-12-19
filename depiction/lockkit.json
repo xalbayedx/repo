@@ -37,6 +37,15 @@
    "views": [
     {
      "class": "DepictionSubheaderView",
+     "title": "2.2.1",
+     "useBoldText": true
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "Added: Home Bar in Notification Center (on by default) and Home Bar in Apps (off by default) in Colors > Lock Screen Parts. Changed: the Home Bar row is now Home Bar Lock Screen."
+    },
+    {
+     "class": "DepictionSubheaderView",
      "title": "2.2.0",
      "useBoldText": true
     },
