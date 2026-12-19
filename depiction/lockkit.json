@@ -37,6 +37,15 @@
    "views": [
     {
      "class": "DepictionSubheaderView",
+     "title": "2.0.4",
+     "useBoldText": true
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "Fixed: weather was days old; LockKit now asks Apple's weather service (the same as the Weather app) for fresh weather. New: Update Every (15 min, 30 min or 1 h) in Weather settings. Use Current Location follows the Weather app's My Location; a typed City works even if it isn't in the Weather app."
+    },
+    {
+     "class": "DepictionSubheaderView",
      "title": "2.0.3",
      "useBoldText": true
     },
