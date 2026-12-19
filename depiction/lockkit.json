@@ -37,6 +37,15 @@
    "views": [
     {
      "class": "DepictionSubheaderView",
+     "title": "2.2.4",
+     "useBoldText": true
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "Removed: the lock screen search added for testing in 2.1.8, so less work each time the lock screen appears."
+    },
+    {
+     "class": "DepictionSubheaderView",
      "title": "2.2.3",
      "useBoldText": true
     },
