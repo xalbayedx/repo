@@ -37,6 +37,15 @@
    "views": [
     {
      "class": "DepictionSubheaderView",
+     "title": "2.2.5",
+     "useBoldText": true
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "Added: Hide While Music Plays for the weather (off by default). Changed: all log files in one place, /var/mobile/Library/Logs. Fixed: false page alarms while music plays."
+    },
+    {
+     "class": "DepictionSubheaderView",
      "title": "2.2.4",
      "useBoldText": true
     },
