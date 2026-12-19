@@ -37,6 +37,15 @@
    "views": [
     {
      "class": "DepictionSubheaderView",
+     "title": "2.1.7",
+     "useBoldText": true
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "Fixed: lock screen Home Bar color (the lock screen's own home bar is colored); the Home Bar color no longer shows in apps while opening them."
+    },
+    {
+     "class": "DepictionSubheaderView",
      "title": "2.1.6",
      "useBoldText": true
     },
