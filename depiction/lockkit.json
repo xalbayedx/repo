@@ -37,6 +37,15 @@
    "views": [
     {
      "class": "DepictionSubheaderView",
+     "title": "2.1.5",
+     "useBoldText": true
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "Fixed: Swipe Up Text color; lock screen Home Bar color. Improved: weather finds the saved place by name after a respring."
+    },
+    {
+     "class": "DepictionSubheaderView",
      "title": "2.1.4",
      "useBoldText": true
     },
