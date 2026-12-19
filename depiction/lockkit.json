@@ -37,6 +37,15 @@
    "views": [
     {
      "class": "DepictionSubheaderView",
+     "title": "2.0.6",
+     "useBoldText": true
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "Removed: the padlock's Match Color, so the padlock keeps iOS's own color like stock iOS (Colors > Text Colors > Lock Icon can still change it). Back: Gap From Clock for Beside Clock (0-40, default 10)."
+    },
+    {
+     "class": "DepictionSubheaderView",
      "title": "2.0.5",
      "useBoldText": true
     },
