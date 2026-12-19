@@ -37,6 +37,15 @@
    "views": [
     {
      "class": "DepictionSubheaderView",
+     "title": "2.1.8",
+     "useBoldText": true
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "Test build: logs where iOS draws the lock screen home bar and Swipe Up Text, to fix their colors next."
+    },
+    {
+     "class": "DepictionSubheaderView",
      "title": "2.1.7",
      "useBoldText": true
     },
