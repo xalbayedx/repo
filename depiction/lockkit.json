@@ -37,6 +37,15 @@
    "views": [
     {
      "class": "DepictionSubheaderView",
+     "title": "2.0.5",
+     "useBoldText": true
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "Fixed: the Status rows in Weather and Up Next settings now show their whole message, wrapping onto more lines instead of being cut off."
+    },
+    {
+     "class": "DepictionSubheaderView",
      "title": "2.0.4",
      "useBoldText": true
     },
