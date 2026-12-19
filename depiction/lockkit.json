@@ -37,6 +37,15 @@
    "views": [
     {
      "class": "DepictionSubheaderView",
+     "title": "2.0.8",
+     "useBoldText": true
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "Fixed: weather could stay hours old; LockKit now waits up to a minute for iOS's weather instead of giving up. Fixed: it no longer asks iOS for weather on every settings change, only on your Update Every schedule, when the place changes, and on Refresh Now."
+    },
+    {
+     "class": "DepictionSubheaderView",
      "title": "2.0.7",
      "useBoldText": true
     },
