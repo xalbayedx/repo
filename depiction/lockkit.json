@@ -37,6 +37,15 @@
    "views": [
     {
      "class": "DepictionSubheaderView",
+     "title": "2.0.7",
+     "useBoldText": true
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "Changed: the padlock follows Text Color when Lock Icon is on Automatic (white keeps iOS's own color). New: Colors > Lock Screen Parts: Flashlight, Camera, Swipe Up Text, Control Center Bar and Home Bar, each with its own color; Default keeps iOS's look."
+    },
+    {
+     "class": "DepictionSubheaderView",
      "title": "2.0.6",
      "useBoldText": true
     },
