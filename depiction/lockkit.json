@@ -37,6 +37,15 @@
    "views": [
     {
      "class": "DepictionSubheaderView",
+     "title": "2.0.9",
+     "useBoldText": true
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "Changed: the weather Status line shows both when Apple last updated the weather and when LockKit last checked for newer weather."
+    },
+    {
+     "class": "DepictionSubheaderView",
      "title": "2.0.8",
      "useBoldText": true
     },
