@@ -37,6 +37,15 @@
    "views": [
     {
      "class": "DepictionSubheaderView",
+     "title": "2.2.2",
+     "useBoldText": true
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "Fixed: the text beside the padlock uses the Swipe Up Text color; the page going up on the lock screen after locking the phone."
+    },
+    {
+     "class": "DepictionSubheaderView",
      "title": "2.2.1",
      "useBoldText": true
     },
