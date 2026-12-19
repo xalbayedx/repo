@@ -37,6 +37,15 @@
    "views": [
     {
      "class": "DepictionSubheaderView",
+     "title": "2.1.0",
+     "useBoldText": true
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "Changed: the Home Bar color shows everywhere (lock screen, Home Screen, inside apps) and applies right away. Fixed: the Swipe Up Text color now changes the text."
+    },
+    {
+     "class": "DepictionSubheaderView",
      "title": "2.0.9",
      "useBoldText": true
     },
