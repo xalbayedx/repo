@@ -37,6 +37,15 @@
    "views": [
     {
      "class": "DepictionSubheaderView",
+     "title": "2.2.6",
+     "useBoldText": true
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "Changed: Debug Logging is off by default and the log is quieter. Improved: battery use of the lock screen and app home bar colors."
+    },
+    {
+     "class": "DepictionSubheaderView",
      "title": "2.2.5",
      "useBoldText": true
     },
