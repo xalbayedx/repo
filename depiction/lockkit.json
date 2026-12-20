@@ -1,0 +1,50 @@
+{
+ "minVersion": "0.1",
+ "class": "DepictionTabView",
+ "headerImage": "https://xalbayedx.github.io/repo/logo.png",
+ "tintColor": "#8C6BFF",
+ "tabs": [
+  {
+   "tabname": "Details",
+   "class": "DepictionStackView",
+   "views": [
+    {
+     "class": "DepictionHeaderView",
+     "title": "LockKit"
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "A calm, modern lock screen for iOS 15 (rootless).\n\n- **Info panel:** big clock, date and your own message, in Modern, Classic or Stacked layouts\n- **Weather** above or beside the clock, or below it\n- **Up Next:** your next event, reminder or alarm, with a countdown\n- **Music player:** Large (like Apple's newer player, tap the artwork to open it), Compact or Mini\n- **Notifications:** List, Count or Stack\n- **Colors** from your wallpaper, fonts, spacing, lock icon and hide options\n- **Quick styles:** Modern, Classic, Minimal and Bold\n\nSettings: Settings > LockKit."
+    },
+    {
+     "class": "DepictionSeparatorView"
+    },
+    {
+     "class": "DepictionTableTextView",
+     "title": "Developer",
+     "text": "xalbayedx"
+    },
+    {
+     "class": "DepictionTableTextView",
+     "title": "Compatibility",
+     "text": "iPhone, iOS 15 only, rootless (Dopamine or palera1n)"
+    }
+   ]
+  },
+  {
+   "tabname": "Changelog",
+   "class": "DepictionStackView",
+   "views": [
+    {
+     "class": "DepictionSubheaderView",
+     "title": "1.0.0",
+     "useBoldText": true
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "The first release. A calm, modern lock screen for iOS 15: info panel with clock, weather and Up Next; LockKit's own music player (Large, Compact, Mini); notification styles (List, Count, Stack); colors, fonts and hide options."
+    }
+   ]
+  }
+ ]
+}
