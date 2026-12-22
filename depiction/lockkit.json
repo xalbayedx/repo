@@ -37,6 +37,15 @@
       "views": [
         {
           "class": "DepictionSubheaderView",
+          "title": "1.2.1",
+          "useBoldText": true
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "Hide While Music Plays: the charging screen and Always-On Dim stay away while music plays, so you keep the music player. Off by default: Settings > LockKit > Charging Screen."
+        },
+        {
+          "class": "DepictionSubheaderView",
           "title": "1.2.0",
           "useBoldText": true
         },
