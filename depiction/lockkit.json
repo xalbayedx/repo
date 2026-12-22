@@ -37,6 +37,15 @@
       "views": [
         {
           "class": "DepictionSubheaderView",
+          "title": "1.2.3",
+          "useBoldText": true
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "New for the music player: Stay Awake While Playing keeps the lock screen on while music plays. The side button still turns it off. Off by default: Settings > LockKit > Music Player > Media Control."
+        },
+        {
+          "class": "DepictionSubheaderView",
           "title": "1.2.2",
           "useBoldText": true
         },
