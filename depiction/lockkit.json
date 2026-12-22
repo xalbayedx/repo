@@ -42,6 +42,18 @@
         },
         {
           "class": "DepictionSubheaderView",
+          "title": "Before you share a log",
+          "useBoldText": true
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "Diagnostic logs from 1.2.4 may contain personal details, such as song titles, artists and place names. Review them and remove anything private before you share them."
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionSubheaderView",
           "title": "Upcoming, not released",
           "useBoldText": true
         },

@@ -19,4 +19,6 @@ Sileo/Zebra repo for LockKit, a lock screen for rootless jailbroken iPhones on i
 
 **Available now:** 1.2.4 (Beta), the only version here. **Upcoming, not released:** the next version is not built, not tested on an iPhone and not available.
 
+**Before you share a log:** Diagnostic logs from 1.2.4 may contain personal details, such as song titles, artists and place names. Review them and remove anything private before you share them.
+
 Testers can add `https://xalbayedx.github.io/repo/` in their package manager.
