@@ -14,7 +14,7 @@
         },
         {
           "class": "DepictionMarkdownView",
-          "markdown": "A calm, modern lock screen for iOS 15 (rootless).\n\n- **Info panel:** big clock, date and your own message, in Modern, Classic or Stacked layouts\n- **Weather** above or beside the clock, or below it\n- **Up Next:** your next event, reminder or alarm, with a countdown\n- **Music player:** Large (like Apple's newer player, tap the artwork to open it), Compact or Mini\n- **Notifications:** List, Count or Stack\n- **Charging screen:** Ring, Liquid or Battery, with the time left until full, and an always-on dim mode\n- **Colors** from your wallpaper, fonts, spacing, lock icon and hide options\n- **Quick styles:** Modern, Classic, Minimal and Bold\n\nSettings: Settings > LockKit."
+          "markdown": "A calm, modern lock screen for iOS 15 (rootless).\n\n- **Info panel:** big clock, date and your own message, in Modern, Classic or Stacked layouts\n- **Weather** above or beside the clock, or below it\n- **Up Next:** your next event, reminder or alarm, with a countdown\n- **Music player:** Large (like Apple's newer player, tap the artwork to open it), Compact or Mini\n- **Notifications:** List or Count\n- **Charging screen:** Ring, Liquid or Battery, with the time left until full, and an always-on dim mode\n- **Colors** from your wallpaper, fonts, spacing, lock icon and hide options\n- **Quick styles:** Modern, Classic, Minimal and Bold\n\nSettings: Settings > LockKit."
         },
         {
           "class": "DepictionSeparatorView"
@@ -35,6 +35,15 @@
       "tabname": "Changelog",
       "class": "DepictionStackView",
       "views": [
+        {
+          "class": "DepictionSubheaderView",
+          "title": "1.2.4",
+          "useBoldText": true
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "Count now sits between the flashlight and camera: drag up from it to open your notifications, drag down to fold them. New Alignment page: move the time, date, weather, Up Next, lock icon and Custom Message on their own. New lock icon position: Beside Date. The music player stays visible when you swipe up. The Music and Charging switches are on the main page, and you can type the value of any slider. The Stack notification style is gone."
+        },
         {
           "class": "DepictionSubheaderView",
           "title": "1.2.3",
