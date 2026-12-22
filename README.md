@@ -1,3 +1,5 @@
+<img src="logo.png" width="96" alt="LockKit logo">
+
 # LockKit Repo
 
 > [!WARNING]
@@ -13,4 +15,8 @@
 >
 > LockKit is independent and not affiliated with or endorsed by Apple.
 
-Sileo/Zebra repo for LockKit. Testers can add `https://xalbayedx.github.io/repo/` in their package manager.
+Sileo/Zebra repo for LockKit, a lock screen for rootless jailbroken iPhones on iOS 15.
+
+**Available now:** 1.2.4 (Beta), the only version here. **Upcoming, not released:** the next version is not built, not tested on an iPhone and not available.
+
+Testers can add `https://xalbayedx.github.io/repo/` in their package manager.

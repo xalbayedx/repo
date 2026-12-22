@@ -2,7 +2,7 @@
   "minVersion": "0.1",
   "class": "DepictionTabView",
   "headerImage": "https://xalbayedx.github.io/repo/logo.png",
-  "tintColor": "#8C6BFF",
+  "tintColor": "#5F8DB8",
   "tabs": [
     {
       "tabname": "Details",
@@ -26,7 +26,28 @@
         },
         {
           "class": "DepictionMarkdownView",
-          "markdown": "A calm, modern lock screen for iOS 15 (rootless).\n\n- **Info panel:** big clock, date and your own message, in Modern, Classic or Stacked layouts\n- **Weather** above or beside the clock, or below it\n- **Up Next:** your next event, reminder or alarm, with a countdown\n- **Music player:** Large (like Apple's newer player, tap the artwork to open it), Compact or Mini\n- **Notifications:** List or Count\n- **Charging screen:** Ring, Liquid or Battery, with the time left until full, and an always-on dim mode\n- **Colors** from your wallpaper, fonts, spacing, lock icon and hide options\n- **Quick styles:** Modern, Classic, Minimal and Bold\n\nSettings: Settings > LockKit."
+          "markdown": "A lock screen for rootless jailbroken iPhones on iOS 15, with clock, weather, plans, music and charging."
+        },
+        {
+          "class": "DepictionSubheaderView",
+          "title": "Available now: 1.2.4 (Beta)",
+          "useBoldText": true
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "- **Clock and date:** Modern, Classic or Stacked, with your own message\n- **Weather:** above, beside or below the clock\n- **Up Next:** your next events, reminders and alarms, with a countdown\n- **Music player:** Large, Compact or Mini, for apps that show in Now Playing\n- **Notifications:** iOS’s list, or one count between the flashlight and camera\n- **Charging screen:** Ring, Liquid or Battery, with an estimate of the time left and an optional dim mode\n- **Style:** colors, fonts, alignment, padlock, status bars and things to hide\n\nSettings: Settings > LockKit."
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionSubheaderView",
+          "title": "Upcoming, not released",
+          "useBoldText": true
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "The next version is still being written: Settings grouped by moment, more Up Next and text controls, and changes meant to fix known problems. It is not built, not tested on an iPhone and not available to download.\n\nThe new logo is only online for now. In 1.2.4, Settings still shows the old one."
         },
         {
           "class": "DepictionSeparatorView"
