@@ -14,7 +14,7 @@
         },
         {
           "class": "DepictionMarkdownView",
-          "markdown": "A calm, modern lock screen for iOS 15 (rootless).\n\n- **Info panel:** big clock, date and your own message, in Modern, Classic or Stacked layouts\n- **Weather** above or beside the clock, or below it\n- **Up Next:** your next event, reminder or alarm, with a countdown\n- **Music player:** Large (like Apple's newer player, tap the artwork to open it), Compact or Mini\n- **Notifications:** List, Count or Stack\n- **Charging screen:** Ring, Liquid or Battery, with the time left until full\n- **Colors** from your wallpaper, fonts, spacing, lock icon and hide options\n- **Quick styles:** Modern, Classic, Minimal and Bold\n\nSettings: Settings > LockKit."
+          "markdown": "A calm, modern lock screen for iOS 15 (rootless).\n\n- **Info panel:** big clock, date and your own message, in Modern, Classic or Stacked layouts\n- **Weather** above or beside the clock, or below it\n- **Up Next:** your next event, reminder or alarm, with a countdown\n- **Music player:** Large (like Apple's newer player, tap the artwork to open it), Compact or Mini\n- **Notifications:** List, Count or Stack\n- **Charging screen:** Ring, Liquid or Battery, with the time left until full, and an always-on dim mode\n- **Colors** from your wallpaper, fonts, spacing, lock icon and hide options\n- **Quick styles:** Modern, Classic, Minimal and Bold\n\nSettings: Settings > LockKit."
         },
         {
           "class": "DepictionSeparatorView"
@@ -35,6 +35,15 @@
       "tabname": "Changelog",
       "class": "DepictionStackView",
       "views": [
+        {
+          "class": "DepictionSubheaderView",
+          "title": "1.2.0",
+          "useBoldText": true
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "Always-On Dim: while plugged in, the screen dims instead of turning off, with the clock, battery and time left (15 min, 30 min or 1 hour). Stay While Charging keeps the charging screen up until you unplug or tap. The charging screen now also shows in Notification Center."
+        },
         {
           "class": "DepictionSubheaderView",
           "title": "1.1.0",
