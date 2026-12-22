@@ -30,7 +30,7 @@
         },
         {
           "class": "DepictionSubheaderView",
-          "title": "Available now: 1.2.4 (Beta)",
+          "title": "What LockKit has",
           "useBoldText": true
         },
         {
@@ -54,12 +54,12 @@
         },
         {
           "class": "DepictionSubheaderView",
-          "title": "Upcoming, not released",
+          "title": "Versions",
           "useBoldText": true
         },
         {
           "class": "DepictionMarkdownView",
-          "markdown": "The next version is still being written: Settings grouped by moment, more Up Next and text controls, and changes meant to fix known problems. It is not built, not tested on an iPhone and not available to download.\n\nThe new logo is only online for now. In 1.2.4, Settings still shows the old one."
+          "markdown": "**1.0.0 Beta:** The first beta of a fresh development phase. It is built but has not been tested on an iPhone yet, so expect problems.\n\n**1.2.4 (Beta):** The version from the earlier phase.\n\nThe numbers start again on purpose, so your package manager sees 1.2.4 as newer and shows it first. To try 1.0.0 Beta, choose version 1.0.0~beta1. Updating everything can move you back to 1.2.4."
         },
         {
           "class": "DepictionSeparatorView"
@@ -89,12 +89,24 @@
         },
         {
           "class": "DepictionSubheaderView",
+          "title": "1.0.0 Beta",
+          "useBoldText": true
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "The first beta of a fresh development phase. It is built but has not been tested on an iPhone yet, so expect problems.\n\nCompared with 1.2.4:\n\n- Settings are grouped by moment, and options that can’t be used are greyed out with a reason\n- Up Next: choose what counts, how it looks, and days or hours to hide it\n- Count: the background can be the default, a color or none\n- More text sizes, and a day and month language\n- Logs and backups are written to leave out more personal details (not tested yet)\n- New logo"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionSubheaderView",
           "title": "1.2.4 (Beta)",
           "useBoldText": true
         },
         {
           "class": "DepictionMarkdownView",
-          "markdown": "**Starting beta of a new development phase.** Earlier versions have been retired and are no longer offered here. The version number continues, so updates keep working.\n\nCount now sits between the flashlight and camera: drag up from it to open your notifications, drag down to fold them. New Alignment page: move the time, date, weather, Up Next, lock icon and Custom Message on their own. New lock icon position: Beside Date. The music player stays visible when you swipe up. The Music and Charging switches are on the main page, and you can type the value of any slider. The Stack notification style is gone."
+          "markdown": "Count now sits between the flashlight and camera: drag up from it to open your notifications, drag down to fold them. New Alignment page: move the time, date, weather, Up Next, lock icon and Custom Message on their own. New lock icon position: Beside Date. The music player stays visible when you swipe up. The Music and Charging switches are on the main page, and you can type the value of any slider. The Stack notification style is gone."
         }
       ]
     }

@@ -17,7 +17,11 @@
 
 Sileo/Zebra repo for LockKit, a lock screen for rootless jailbroken iPhones on iOS 15.
 
-**Available now:** 1.2.4 (Beta), the only version here. **Upcoming, not released:** the next version is not built, not tested on an iPhone and not available.
+**1.0.0 Beta:** The first beta of a fresh development phase. It is built but has not been tested on an iPhone yet, so expect problems.
+
+**1.2.4 (Beta):** The version from the earlier phase.
+
+The numbers start again on purpose, so your package manager sees 1.2.4 as newer and shows it first. To try 1.0.0 Beta, choose version 1.0.0~beta1. Updating everything can move you back to 1.2.4.
 
 **Before you share a log:** Diagnostic logs from 1.2.4 may contain personal details, such as song titles, artists and place names. Review them and remove anything private before you share them.
 
