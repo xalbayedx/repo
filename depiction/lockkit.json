@@ -37,6 +37,15 @@
       "views": [
         {
           "class": "DepictionSubheaderView",
+          "title": "1.2.2",
+          "useBoldText": true
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "The music player at the bottom now moves with your finger when you swipe the lock screen up, and fades out so notifications can be read. New for Compact: Tap Artwork to Open shows the album art big above the box, like Large. Off by default: Settings > LockKit > Music Player > Artwork."
+        },
+        {
+          "class": "DepictionSubheaderView",
           "title": "1.2.1",
           "useBoldText": true
         },
