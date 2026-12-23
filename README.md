@@ -17,11 +17,13 @@
 
 Sileo/Zebra repo for LockKit, a lock screen for rootless jailbroken iPhones on iOS 15.
 
-**1.0.0 Beta 2:** The latest version, 1.0.0~beta2. It is part of a fresh development phase and has had very little testing on an iPhone, so expect problems.
+**1.0.0 Beta 3:** The latest version, 1.0.0~beta3. It is built but has not been tested on an iPhone yet, so expect problems.
 
-Beta 1 could crash the lock screen when you unlocked with the big music cover open. Beta 2 has a fix for this, which is not confirmed on an iPhone yet. If you have beta 1, please update.
+Beta 3 is meant to fix two things with the big music cover open: a piece of its background staying under the home bar while you unlock, and the player not moving when you swipe up or down.
 
-The numbers start again on purpose, so if you have 1.2.4, this will not show as an update: uninstall 1.2.4 first, then install 1.0.0 Beta 2.
+Beta 1 could crash the lock screen when you unlocked with the big music cover open. Beta 2 and later include a fix for this. If you have beta 1, please update.
+
+The numbers start again on purpose, so if you have 1.2.4, this will not show as an update: uninstall 1.2.4 first, then install 1.0.0 Beta 3.
 
 **Before you share a log:** Diagnostic logs from 1.2.4 may contain personal details, such as song titles, artists and place names. Review them and remove anything private before you share them.
 
