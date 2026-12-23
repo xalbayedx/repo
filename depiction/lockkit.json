@@ -59,7 +59,7 @@
         },
         {
           "class": "DepictionMarkdownView",
-          "markdown": "**1.0.0 Beta:** The first beta of a fresh development phase. It is built but has not been tested on an iPhone yet, so expect problems.\n\nThis is the only version here. The numbers start again on purpose, so if you have 1.2.4, this will not show as an update: uninstall 1.2.4 first, then install 1.0.0 Beta."
+          "markdown": "**1.0.0 Beta 2:** The latest version, 1.0.0~beta2. It is part of a fresh development phase and has had very little testing on an iPhone, so expect problems.\n\nBeta 1 could crash the lock screen when you unlocked with the big music cover open. Beta 2 has a fix for this, which is not confirmed on an iPhone yet. If you have beta 1, please update.\n\nThe numbers start again on purpose, so if you have 1.2.4, this will not show as an update: uninstall 1.2.4 first, then install 1.0.0 Beta 2."
         },
         {
           "class": "DepictionSeparatorView"
@@ -89,12 +89,24 @@
         },
         {
           "class": "DepictionSubheaderView",
-          "title": "1.0.0 Beta",
+          "title": "1.0.0 Beta 2",
           "useBoldText": true
         },
         {
           "class": "DepictionMarkdownView",
-          "markdown": "The first beta of a fresh development phase. It is built but has not been tested on an iPhone yet, so expect problems.\n\nNew in this version:\n\n- Settings are grouped by moment, and options that can’t be used are greyed out with a reason\n- Up Next: choose what counts, how it looks, and days or hours to hide it\n- Count: the background can be the default, a color or none\n- More text sizes, and a day and month language\n- Logs and backups are written to leave out more personal details (not tested yet)\n- New logo"
+          "markdown": "- A fix for the lock screen crashing when you unlock with the big music cover open (not confirmed on an iPhone yet)"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionSubheaderView",
+          "title": "1.0.0 Beta 1",
+          "useBoldText": true
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "The first beta of a fresh development phase.\n\nNew in this version:\n\n- Settings are grouped by moment, and options that can’t be used are greyed out with a reason\n- Up Next: choose what counts, how it looks, and days or hours to hide it\n- Count: the background can be the default, a color or none\n- More text sizes, and a day and month language\n- Logs and backups are written to leave out more personal details (not tested yet)\n- New logo"
         }
       ]
     }
