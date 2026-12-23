@@ -19,13 +19,13 @@ Sileo/Zebra repo for LockKit, a lock screen for rootless jailbroken iPhones on i
 
 Developed by **xalbayedx**.
 
-**1.0.0 Beta 4:** The latest version, 1.0.0~beta4. It was checked on a computer but has not been tested on an iPhone yet, so expect problems.
+**1.0.0 Beta 5:** The latest version, 1.0.0~beta5. It was checked on a computer but has not been tested on an iPhone yet, so expect problems.
 
-Beta 4 rearranges Settings, adds a search bar, picks clearer text colors on mixed wallpapers, and is meant to redraw less. The Large player style is gone; in Compact, tapping the cover can still show it big if that switch is on. If something goes wrong, beta 3 is still available.
+Beta 5 puts Weather, Music Player and Up Next on one short page each with a small preview, and is meant to fix the player showing over the camera, the timeline jumping back, and color rows that did not respond. The Classic clock look is gone and becomes Modern. If something goes wrong, beta 4 is still available.
 
 Beta 1 could crash the lock screen when you unlocked with the big music cover open. Beta 2 and later include a fix for this. If you have beta 1, please update.
 
-The numbers start again on purpose, so if you have 1.2.4, this will not show as an update: uninstall 1.2.4 first, then install 1.0.0 Beta 4.
+The numbers start again on purpose, so if you have 1.2.4, this will not show as an update: uninstall 1.2.4 first, then install 1.0.0 Beta 5.
 
 **Before you share a log:** Diagnostic logs from 1.2.4 may contain personal details, such as song titles, artists and place names. Review them and remove anything private before you share them.
 

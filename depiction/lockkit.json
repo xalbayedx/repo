@@ -39,7 +39,7 @@
         },
         {
           "class": "DepictionMarkdownView",
-          "markdown": "- **Clock and date:** Modern, Classic or Stacked, with your own message\n- **Weather:** above, beside or below the clock\n- **Up Next:** your next events, reminders and alarms, with a countdown\n- **Music player:** Compact or Mini, for apps that show in Now Playing\n- **Notifications:** iOS’s list, or one count between the flashlight and camera\n- **Charging screen:** Ring, Liquid or Battery, with an estimate of the time left and an optional dim mode\n- **Style:** colors, fonts, alignment, padlock, status bars and things to hide\n\nSettings: Settings > LockKit."
+          "markdown": "- **Clock and date:** Modern or Stacked, with your own message\n- **Weather:** above, beside or below the clock\n- **Up Next:** your next events, reminders and alarms, with a countdown\n- **Music player:** Compact or Mini, for apps that show in Now Playing\n- **Notifications:** iOS’s list, or one count between the flashlight and camera\n- **Charging screen:** Ring, Liquid or Battery, with an estimate of the time left and an optional dim mode\n- **Style:** colors, fonts, alignment, padlock, status bars and things to hide\n\nSettings: Settings > LockKit."
         },
         {
           "class": "DepictionSeparatorView"
@@ -63,7 +63,7 @@
         },
         {
           "class": "DepictionMarkdownView",
-          "markdown": "**1.0.0 Beta 4:** The latest version, 1.0.0~beta4. It was checked on a computer but has not been tested on an iPhone yet, so expect problems.\n\nBeta 4 rearranges Settings, adds a search bar, picks clearer text colors on mixed wallpapers, and is meant to redraw less. The Large player style is gone; in Compact, tapping the cover can still show it big if that switch is on. If something goes wrong, beta 3 is still available.\n\nBeta 1 could crash the lock screen when you unlocked with the big music cover open. Beta 2 and later include a fix for this. If you have beta 1, please update.\n\nThe numbers start again on purpose, so if you have 1.2.4, this will not show as an update: uninstall 1.2.4 first, then install 1.0.0 Beta 4."
+          "markdown": "**1.0.0 Beta 5:** The latest version, 1.0.0~beta5. It was checked on a computer but has not been tested on an iPhone yet, so expect problems.\n\nBeta 5 puts Weather, Music Player and Up Next on one short page each with a small preview, and is meant to fix the player showing over the camera, the timeline jumping back, and color rows that did not respond. The Classic clock look is gone and becomes Modern. If something goes wrong, beta 4 is still available.\n\nBeta 1 could crash the lock screen when you unlocked with the big music cover open. Beta 2 and later include a fix for this. If you have beta 1, please update.\n\nThe numbers start again on purpose, so if you have 1.2.4, this will not show as an update: uninstall 1.2.4 first, then install 1.0.0 Beta 5."
         },
         {
           "class": "DepictionSeparatorView"
@@ -87,6 +87,18 @@
         {
           "class": "DepictionMarkdownView",
           "markdown": "**⚠️ Beta, for testing only.** Not a finished public release. Read the notice on the Details tab before installing."
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionSubheaderView",
+          "title": "1.0.0 Beta 5",
+          "useBoldText": true
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "Checked on a computer only. Not tested on an iPhone yet.\n\n- Weather, Music Player and Up Next: one short page each, with a small preview that follows your choices\n- Meant to fix the music player staying over the camera and widgets pages\n- Meant to fix the song timeline jumping back after you move it\n- Meant to fix rows on the Colors page that did not respond\n- Respring is back at the top of the main page\n- Volume and AirPlay are two switches\n- The Classic clock look is removed and becomes Modern; Swap Date and Time is new for Modern\n- Text Color is the default for the whole lock screen; items can still have their own. Accent Color is removed\n- More fonts, and text sizes with a preview\n- Padlock: four places to pick from, and Match Layout\n- Optional battery at the padlock's place, off by default\n- Optional Smart Layout that adapts gaps and sizes when space is tight, off by default\n- Charging: a new Mini style and a simpler page\n- Undo Last Reset\n- Up Next: Hide Names Until Unlocked is off on new installs. If you update, yours stays as it was\n- A \"Developed by xalbayedx\" line in Settings"
         },
         {
           "class": "DepictionSeparatorView"
