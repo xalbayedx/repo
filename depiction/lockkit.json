@@ -14,7 +14,11 @@
         },
         {
           "class": "DepictionSubheaderView",
-          "title": "Developed by xalbayedx"
+          "title": "Developed by xalbayedx · Free to use"
+        },
+        {
+          "class": "DepictionSubheaderView",
+          "title": "Redistribution requires prior permission."
         },
         {
           "class": "DepictionSubheaderView",
@@ -39,7 +43,7 @@
         },
         {
           "class": "DepictionMarkdownView",
-          "markdown": "- **Clock and date:** Modern or Stacked, with your own message\n- **Weather:** above, beside or below the clock\n- **Up Next:** your next events, reminders and alarms, with a countdown\n- **Music player:** Compact or Mini, for apps that show in Now Playing\n- **Notifications:** iOS’s list, or one count between the flashlight and camera\n- **Charging screen:** Ring, Liquid or Battery, with an estimate of the time left and an optional dim mode\n- **Style:** colors, fonts, alignment, padlock, status bars and things to hide\n\nSettings: Settings > LockKit."
+          "markdown": "- **Clock and date:** Modern or Stacked. Each look keeps its own sizes, spaces and sides\n- **Weather:** above, beside or below the clock\n- **Up Next:** your next events, reminders and alarms, in a Normal, Compact or Mini style\n- **Music player:** Compact or Mini, at the top or bottom, for apps that show in Now Playing\n- **Notifications:** iOS’s list, or one count between the flashlight and camera\n- **Charging screen:** Ring, Liquid or Battery, with an estimate of the time left and an optional dim mode\n- **Style:** your own message, colors, fonts, sizes, sides, the padlock, and things to hide on the lock screen and in the status bar\n- **Settings:** a small preview, search, backup, restore, and undo of the last reset\n\nSettings: Settings > LockKit."
         },
         {
           "class": "DepictionSeparatorView"
@@ -51,7 +55,7 @@
         },
         {
           "class": "DepictionMarkdownView",
-          "markdown": "Diagnostic logs from 1.2.4 may contain personal details, such as song titles, artists and place names. Review them and remove anything private before you share them."
+          "markdown": "LockKit is written to leave song titles, places and event names out of its logs. That has not been checked on an iPhone yet, so read a log before you share it. One log file lists the other tweaks on your phone."
         },
         {
           "class": "DepictionSeparatorView"
@@ -63,7 +67,7 @@
         },
         {
           "class": "DepictionMarkdownView",
-          "markdown": "**1.0.0 Beta 5:** The latest version, 1.0.0~beta5. It was checked on a computer but has not been tested on an iPhone yet, so expect problems.\n\nBeta 5 puts Weather, Music Player and Up Next on one short page each with a small preview, and is meant to fix the player showing over the camera, the timeline jumping back, and color rows that did not respond. The Classic clock look is gone and becomes Modern. If something goes wrong, beta 4 is still available.\n\nBeta 1 could crash the lock screen when you unlocked with the big music cover open. Beta 2 and later include a fix for this. If you have beta 1, please update.\n\nThe numbers start again on purpose, so if you have 1.2.4, this will not show as an update: uninstall 1.2.4 first, then install 1.0.0 Beta 5."
+          "markdown": "**1.0.0 Beta 1** (1.0.0~beta1) is the first beta of the redesign. It was built and checked on a computer. **It has not been tested on an iPhone yet**, so expect problems.\n\n**Installing over an older LockKit**\n\n1. If you have any older LockKit (1.2.4, or an earlier 1.0.0 beta), back up your settings in Settings › LockKit › Diagnostics & Support.\n2. Uninstall the older version. Package managers see it as newer, so this beta does not show as an update.\n3. Install 1.0.0 Beta 1, respring, and lock and unlock once.\n"
         },
         {
           "class": "DepictionSeparatorView"
@@ -93,60 +97,12 @@
         },
         {
           "class": "DepictionSubheaderView",
-          "title": "1.0.0 Beta 5",
-          "useBoldText": true
-        },
-        {
-          "class": "DepictionMarkdownView",
-          "markdown": "Checked on a computer only. Not tested on an iPhone yet.\n\n- Weather, Music Player and Up Next: one short page each, with a small preview that follows your choices\n- Meant to fix the music player staying over the camera and widgets pages\n- Meant to fix the song timeline jumping back after you move it\n- Meant to fix rows on the Colors page that did not respond\n- Respring is back at the top of the main page\n- Volume and AirPlay are two switches\n- The Classic clock look is removed and becomes Modern; Swap Date and Time is new for Modern\n- Text Color is the default for the whole lock screen; items can still have their own. Accent Color is removed\n- More fonts, and text sizes with a preview\n- Padlock: four places to pick from, and Match Layout\n- Optional battery at the padlock's place, off by default\n- Optional Smart Layout that adapts gaps and sizes when space is tight, off by default\n- Charging: a new Mini style and a simpler page\n- Undo Last Reset\n- Up Next: Hide Names Until Unlocked is off on new installs. If you update, yours stays as it was\n- A \"Developed by xalbayedx\" line in Settings"
-        },
-        {
-          "class": "DepictionSeparatorView"
-        },
-        {
-          "class": "DepictionSubheaderView",
-          "title": "1.0.0 Beta 4",
-          "useBoldText": true
-        },
-        {
-          "class": "DepictionMarkdownView",
-          "markdown": "Checked on a computer only. Not tested on an iPhone yet.\n\n- Settings search\n- Colors open under each item, with ready colors and + for your own\n- Backgrounds are picked from small pictures\n- One table for what to hide in the status bar on the lock screen, Home Screen, apps and Control Center\n- The days to hide Up Next are seven buttons in one place\n- More greyed-out options, each with a short reason, and clearer names and notes\n- Adaptive Contrast picks white or dark text for each part of the wallpaper\n- Song Timeline shows the time played and left\n- The Large player style is removed; Compact can still show the big cover\n- Meant to redraw less, pause drawing while the screen is off, and do less work when apps open\n- Meant to fix the music player not coming back after leaving Safe Mode\n- Support Me opens a Ko-fi page. It is voluntary and unlocks nothing"
-        },
-        {
-          "class": "DepictionSeparatorView"
-        },
-        {
-          "class": "DepictionSubheaderView",
-          "title": "1.0.0 Beta 3",
-          "useBoldText": true
-        },
-        {
-          "class": "DepictionMarkdownView",
-          "markdown": "Not tested on an iPhone yet. With the big music cover open, it is meant to fix:\n\n- A piece of the cover's background staying under the home bar while you unlock\n- The player and cover not moving when you swipe up or down"
-        },
-        {
-          "class": "DepictionSeparatorView"
-        },
-        {
-          "class": "DepictionSubheaderView",
-          "title": "1.0.0 Beta 2",
-          "useBoldText": true
-        },
-        {
-          "class": "DepictionMarkdownView",
-          "markdown": "- A fix for the lock screen crashing when you unlock with the big music cover open"
-        },
-        {
-          "class": "DepictionSeparatorView"
-        },
-        {
-          "class": "DepictionSubheaderView",
           "title": "1.0.0 Beta 1",
           "useBoldText": true
         },
         {
           "class": "DepictionMarkdownView",
-          "markdown": "The first beta of a fresh development phase.\n\nNew in this version:\n\n- Settings are grouped by moment, and options that can’t be used are greyed out with a reason\n- Up Next: choose what counts, how it looks, and days or hours to hide it\n- Count: the background can be the default, a color or none\n- More text sizes, and a day and month language\n- Logs and backups are written to leave out more personal details (not tested yet)\n- New logo"
+          "markdown": "The first beta of the redesign. Built and checked on a computer only. Not tested on an iPhone yet."
         }
       ]
     }

@@ -17,16 +17,15 @@
 
 Sileo/Zebra repo for LockKit, a lock screen for rootless jailbroken iPhones on iOS 15.
 
-Developed by **xalbayedx**.
+**1.0.0 Beta 1** (`1.0.0~beta1`) is the first beta of the redesign. It was built and checked on a computer. **It has not been tested on an iPhone yet**, so expect problems.
 
-**1.0.0 Beta 5:** The latest version, 1.0.0~beta5. It was checked on a computer but has not been tested on an iPhone yet, so expect problems.
+1. If you have any older LockKit (1.2.4, or an earlier 1.0.0 beta), back up your settings in Settings › LockKit › Diagnostics & Support.
+2. Uninstall the older version. Package managers see it as newer, so this beta does not show as an update.
+3. Install 1.0.0 Beta 1, respring, and lock and unlock once.
 
-Beta 5 puts Weather, Music Player and Up Next on one short page each with a small preview, and is meant to fix the player showing over the camera, the timeline jumping back, and color rows that did not respond. The Classic clock look is gone and becomes Modern. If something goes wrong, beta 4 is still available.
-
-Beta 1 could crash the lock screen when you unlocked with the big music cover open. Beta 2 and later include a fix for this. If you have beta 1, please update.
-
-The numbers start again on purpose, so if you have 1.2.4, this will not show as an update: uninstall 1.2.4 first, then install 1.0.0 Beta 5.
-
-**Before you share a log:** Diagnostic logs from 1.2.4 may contain personal details, such as song titles, artists and place names. Review them and remove anything private before you share them.
+**Before you share a log:** LockKit is written to leave song titles, places and event names out of its logs. That has not been checked on an iPhone yet, so read a log before you share it. One log file lists the other tweaks on your phone.
 
 Testers can add `https://xalbayedx.github.io/repo/` in their package manager.
+
+Developed by xalbayedx · Free to use\
+Redistribution requires prior permission.
