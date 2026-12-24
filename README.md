@@ -17,11 +17,11 @@
 
 Sileo/Zebra repo for LockKit, a lock screen for rootless jailbroken iPhones on iOS 15.
 
-**1.0.0 Beta 1** (`1.0.0~beta1`) is the first beta of the redesign. It was built and checked on a computer. **It has not been tested on an iPhone yet**, so expect problems.
+**1.0.0 Beta 2** (`1.0.0~beta2`) is the second test beta of the redesign. It compiled successfully with Xcode 16.4 and its package was checked on a computer. **It has not been tested on an iPhone yet**, so expect problems.
 
-1. If you have any older LockKit (1.2.4, or an earlier 1.0.0 beta), back up your settings in Settings › LockKit › Diagnostics & Support.
-2. Uninstall the older version. Package managers see it as newer, so this beta does not show as an update.
-3. Install 1.0.0 Beta 1, respring, and lock and unlock once.
+1. Back up your LockKit settings in Settings > LockKit > Help & Backup (Diagnostics & Support in older versions).
+2. If you installed the redesign Beta 1, update normally from this source. If you have 1.2.4 or a beta from the earlier development phase, uninstall it first to avoid version-number conflicts.
+3. Install 1.0.0 Beta 2, respring, and lock and unlock once.
 
 **Before you share a log:** LockKit is written to leave song titles, places and event names out of its logs. That has not been checked on an iPhone yet, so read a log before you share it. One log file lists the other tweaks on your phone.
 
